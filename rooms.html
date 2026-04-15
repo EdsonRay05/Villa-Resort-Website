@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Pool | Villas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
+</head>
+<body>
+  <header class="site-header solid-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand dark-brand">Serenity Pool</a>
+      <div class="nav-links dark-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html" class="active-link">Villas</a>
+        <a href="contact.html">Contact</a>
+        <a href="book.html" class="nav-btn">Reserve Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-offset">
+    <section class="page-hero container">
+      <p class="eyebrow dark">Our collection</p>
+      <h1>Choose the villa that fits your stay.</h1>
+      <p>Browse carefully selected villas with immersive previews, curated details, and direct booking access.</p>
+    </section>
+
+    <section class="rooms-gallery container">
+      <article class="room-card" onclick="openModal('Standard Villa')">
+        <div class="room-media"><img src="https://baliluxuryprivatevillas.com/villas-photo/gallery/22_113220919633%2bPool-main-building-view_4231.jpg" alt="Standard Villa" /></div>
+        <div class="room-content"><p>Standard Villa</p><h3>Private pool comfort for quiet getaways</h3><span>Private pool • Spacious layout • Relaxed atmosphere</span></div>
+      </article>
+      <article class="room-card" onclick="openModal('Luxury Villa')">
+        <div class="room-media"><img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/818685901.jpg?k=de45bbf4736e53a6884633eafb0bfcb2947de32b970cf5aeed9a4d3f1f3ac9ca&o=" alt="Luxury Villa" /></div>
+        <div class="room-content"><p>Luxury Villa</p><h3>Polished resort style with elevated ambiance</h3><span>Beachfront feel • Infinity view • Premium finish</span></div>
+      </article>
+      <article class="room-card" onclick="openModal('Event Villa')">
+        <div class="room-media"><img src="https://toanhuyhoang.com/wp-content/uploads/2021/08/ocean-villas-resort-1024x684.jpg" alt="Event Villa" /></div>
+        <div class="room-content"><p>Event Villa</p><h3>Generous spaces built for celebrations</h3><span>Large capacity • Event-ready • Resort backdrop</span></div>
+      </article>
+    </section>
+  </main>
+
+  <div class="villa-modal" id="villaModal">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-btn" onclick="closeModal()" aria-label="Close modal">×</button>
+      <img id="modalImg" alt="Selected villa image" onclick="openGallery()">
+      <div class="modal-meta"><div><p class="eyebrow dark">Villa details</p><h2 id="modalTitle"></h2></div><a id="bookNowBtn" class="btn btn-primary">Book This Villa</a></div>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <div class="gallery-modal" id="galleryModal">
+    <button class="close-btn gallery-close" onclick="closeGallery()" aria-label="Close gallery">×</button>
+    <img id="galleryMain" alt="Villa gallery preview">
+    <div class="gallery-thumbs" id="galleryThumbs"></div>
+  </div>
+
+<script>
+const villaData={"Standard Villa":{img:"https://baliluxuryprivatevillas.com/villas-photo/gallery/22_113220919633+Pool-main-building-view_4231.jpg",gallery:["https://baliluxuryprivatevillas.com/villas-photo/gallery/22_113220919633%2bPool-main-building-view_4231.jpg","https://baliluxuryprivatevillas.com/villas-photo/gallery/22_71944835015+Ensuite-bedroom-4-4326.jpg","https://baliluxuryprivatevillas.com/villas-photo/gallery/22_10671881718+Living-room-view-42421.jpg","https://baliluxuryprivatevillas.com/villas-photo/gallery/22_69823368220+Dinner-time-4590.jpg"],desc:`A refined private villa experience with natural light, a central pool setting, comfortable shared spaces, and a layout designed for relaxed group stays.`},"Luxury Villa":{img:"https://cf.bstatic.com/xdata/images/hotel/max1024x768/818685901.jpg?k=de45bbf4736e53a6884633eafb0bfcb2947de32b970cf5aeed9a4d3f1f3ac9ca&o=",gallery:["https://cf.bstatic.com/xdata/images/hotel/max1024x768/818686217.jpg?k=f4909cc7ee613337f4791708e6a7168135fb02debff6047db3534e4d12b03e04&o=","https://cf.bstatic.com/xdata/images/hotel/max1024x768/818686185.jpg?k=80f156149646b70c8622a71b5c4293fcbefa728b620a90e4de6e702a0083735e&o=","https://cf.bstatic.com/xdata/images/hotel/max1024x768/818686173.jpg?k=494136cede8d04e24b2516e408dab34e27daf7e4d2b3e000db7381fd9585eacb&o="],desc:`An elevated villa stay with resort-level ambiance, polished finishes, airy interiors, and a more luxurious atmosphere for couples or premium escapes.`},"Event Villa":{img:"https://toanhuyhoang.com/wp-content/uploads/2021/08/ocean-villas-resort-1024x684.jpg",gallery:["https://toanhuyhoang.com/wp-content/uploads/2021/08/Ocean-Villas-resosrt-1024x705.jpg","https://toanhuyhoang.com/wp-content/uploads/2021/08/ocean-villas-resort-1024x684.jpg"],desc:`A spacious villa built for memorable gatherings, offering a scenic resort backdrop, flexible room configuration, and a stronger event-ready atmosphere.`}};
+let currentGallery=[];function openModal(villa){const data=villaData[villa];if(!data)return;document.getElementById('modalImg').src=data.img;document.getElementById('modalTitle').innerText=villa;document.getElementById('modalDesc').innerText=data.desc;currentGallery=data.gallery;document.getElementById('bookNowBtn').href=`book.html?villa=${encodeURIComponent(villa)}`;document.getElementById('villaModal').style.display='flex';document.body.style.overflow='hidden';}function closeModal(){document.getElementById('villaModal').style.display='none';document.body.style.overflow='auto';}function openGallery(){const gallery=document.getElementById('galleryModal');const main=document.getElementById('galleryMain');const thumbs=document.getElementById('galleryThumbs');gallery.style.display='flex';main.src=currentGallery[0];thumbs.innerHTML='';currentGallery.forEach(img=>{const t=document.createElement('img');t.src=img;t.alt='Villa gallery thumbnail';t.onclick=(e)=>{e.stopPropagation();main.src=img;};thumbs.appendChild(t);});}function closeGallery(){document.getElementById('galleryModal').style.display='none';}window.addEventListener('click',(e)=>{if(e.target===document.getElementById('villaModal'))closeModal();if(e.target===document.getElementById('galleryModal'))closeGallery();});document.addEventListener('keydown',(e)=>{if(e.key==='Escape'){closeModal();closeGallery();}});
+</script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+.hero-section {
+  min-height: 100vh;
+  position: relative;
+  background: linear-gradient(120deg, rgba(17, 13, 10, 0.74), rgba(17, 13, 10, 0.38)), url('../images/resort.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255,255,255,0.16), transparent 34%);
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 2rem;
+  align-items: end;
+  padding-top: 8rem;
+}
+
+.hero-copy {
+  color: var(--white);
+  max-width: 720px;
+}
+
+.hero-text {
+  max-width: 620px;
+  color: rgba(255,255,255,0.82);
+  font-size: 1.08rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.hero-stats div {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 20px;
+  padding: 1rem 1.25rem;
+  min-width: 150px;
+  backdrop-filter: blur(14px);
+}
+
+.hero-stats strong {
+  display: block;
+  color: var(--white);
+  font-size: 1.5rem;
+}
+
+.hero-stats span {
+  color: rgba(255,255,255,0.72);
+  font-size: 0.9rem;
+}
+
+.booking-preview-card {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(18px);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.booking-preview-card p,
+.booking-preview-card li {
+  color: rgba(255,255,255,0.76);
+}
+
+.booking-preview-card ul {
+  padding-left: 1rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.card-label {
+  color: #f5d6b0 !important;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.9rem;
+}
+
+.availability-section {
+  padding-top: 0;
+  margin-top: -3rem;
+  position: relative;
+  z-index: 5;
+}
+
+.availability-box {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+
+.availability-copy {
+  margin-bottom: 1.5rem;
+}
+
+.availability-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  align-items: end;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.input-group input,
+.input-group select {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.button-wrap {
+  justify-content: end;
+}
+
+.trust-strip {
+  padding: 1.5rem 0 2rem;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.trust-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.trust-item strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--text);
+}
+
+.trust-item span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.intro-grid,
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.section-copy {
+  max-width: 560px;
+  font-size: 1.03rem;
+}
+
+.perks-section,
+.features-section,
+.amenities-section {
+  background: var(--surface);
+}
+
+.perks-grid,
+.feature-grid,
+.amenities-grid,
+.reviews-grid,
+.nearby-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.perk-card,
+.feature-card,
+.amenity-card,
+.review-card,
+.nearby-card,
+.map-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.perk-card,
+.feature-card,
+.amenity-card,
+.review-card,
+.nearby-card {
+  padding: 2rem;
+}
+
+.feature-number,
+.review-score {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.villa-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr 0.9fr;
+  gap: 1.5rem;
+}
+
+.villa-card {
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  min-height: 100%;
+}
+
+.villa-card img {
+  height: 290px;
+}
+
+.large-card img {
+  height: 100%;
+  min-height: 380px;
+}
+
+.villa-card-body {
+  padding: 1.4rem;
+}
+
+.villa-tag {
+  color: var(--accent-dark);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.8rem;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.location-copy > p:last-of-type {
+  margin: 1rem 0 1.2rem;
+}
+
+.location-points {
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.location-points li {
+  margin-bottom: 0.7rem;
+}
+
+.map-card {
+  overflow: hidden;
+  min-height: 420px;
+  border-radius: var(--radius-lg);
+}
+
+.map-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  border: 0;
+}
+
+.experience-image img {
+  min-height: 460px;
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+}
+
+.experience-content p {
+  margin: 1.25rem 0 1.75rem;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  background: #25D366;
+  color: #fff;
+  padding: 0.95rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(37, 211, 102, 0.3);
+  z-index: 999;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+  background: #1ebe5d;
+}
+
+.ai-chat-widget {
+  position: fixed;
+  right: 24px;
+  bottom: 90px;
+  z-index: 1000;
+}
+
+.ai-chat-toggle {
+  background: #1e1b18;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 14px 30px rgba(30, 27, 24, 0.22);
+}
+
+.ai-chat-box {
+  width: 340px;
+  max-width: calc(100vw - 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: 24px;
+  overflow: hidden;
+  margin-top: 0.75rem;
+  display: none;
+}
+
+.ai-chat-box.active {
+  display: block;
+}
+
+.ai-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1rem 0.9rem;
+  background: #1e1b18;
+  color: #fff;
+}
+
+.ai-chat-header strong {
+  display: block;
+  font-size: 0.98rem;
+}
+
+.ai-chat-header span {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.ai-chat-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.ai-chat-body {
+  padding: 1rem;
+  max-height: 280px;
+  overflow-y: auto;
+  background: #fcfaf7;
+}
+
+.ai-message {
+  max-width: 85%;
+  padding: 0.8rem 0.95rem;
+  border-radius: 16px;
+  margin-bottom: 0.75rem;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.ai-message.bot {
+  background: #efe3d4;
+  color: var(--text);
+  border-bottom-left-radius: 6px;
+}
+
+.ai-message.user {
+  background: var(--accent);
+  color: #fff;
+  margin-left: auto;
+  border-bottom-right-radius: 6px;
+}
+
+.ai-chat-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0 1rem 1rem;
+  background: #fcfaf7;
+}
+
+.suggestion-btn {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.ai-chat-input-wrap {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.ai-chat-input-wrap input {
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.85rem 1rem;
+  outline: none;
+}
+
+.ai-chat-input-wrap button {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 980px) {
+  .hero-grid,
+  .availability-form,
+  .trust-grid,
+  .intro-grid,
+  .perks-grid,
+  .feature-grid,
+  .amenities-grid,
+  .reviews-grid,
+  .nearby-grid,
+  .villa-grid,
+  .experience-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-grid {
+    padding-top: 9rem;
+  }
+
+  .booking-preview-card {
+    max-width: 520px;
+  }
+
+  .availability-section {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .ai-chat-widget {
+    right: 16px;
+    bottom: 84px;
+  }
+
+  .ai-chat-box {
+    width: min(340px, calc(100vw - 1.5rem));
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+  }
+}

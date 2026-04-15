@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Pool | Reserve</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/book.css" />
+</head>
+<body>
+  <header class="site-header solid-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand dark-brand">Serenity Pool</a>
+      <div class="nav-links dark-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Villas</a>
+        <a href="contact.html">Contact</a>
+        <a href="book.html" class="active-link nav-btn">Reserve Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-offset">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow dark">Reservation</p>
+        <h1>Complete your villa booking.</h1>
+        <p>Select your preferred villa and finalize your details through a cleaner, more premium booking experience.</p>
+      </div>
+    </section>
+
+    <section id="roomSelection" class="section">
+      <div class="container room-grid">
+        <article class="room-card card-surface">
+          <img src="https://baliluxuryprivatevillas.com/villas-photo/gallery/22_113220919633%2bPool-main-building-view_4231.jpg" alt="Standard Room">
+          <div class="overlay-content">
+            <h3>Standard Room</h3>
+            <p>₱2,800 per night</p>
+            <button class="btn btn-primary select-room" data-villa="Standard Room">Book Now</button>
+          </div>
+        </article>
+
+        <article class="room-card card-surface">
+          <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/818685901.jpg?k=de45bbf4736e53a6884633eafb0bfcb2947de32b970cf5aeed9a4d3f1f3ac9ca&o=" alt="Couple Room">
+          <div class="overlay-content">
+            <h3>Couple Room</h3>
+            <p>₱3,200 per night</p>
+            <button class="btn btn-primary select-room" data-villa="Couple Room">Book Now</button>
+          </div>
+        </article>
+
+        <article class="room-card card-surface">
+          <img src="https://toanhuyhoang.com/wp-content/uploads/2021/08/ocean-villas-resort-1024x684.jpg" alt="Family Room">
+          <div class="overlay-content">
+            <h3>Family Room</h3>
+            <p>₱3,500 per night</p>
+            <button class="btn btn-primary select-room" data-villa="Family Room">Book Now</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-wrapper" id="bookingWrapper">
+        <div class="booking-left card-surface">
+          <p class="eyebrow dark">Selected stay</p>
+          <h2 id="villaTitle">Villa details</h2>
+
+          <div class="info-box">
+            <div class="detail-row">
+              <div>
+                <small>PER NIGHT</small>
+                <h3>₱<span id="villaPrice">----</span></h3>
+              </div>
+              <div>
+                <small>CAPACITY</small>
+                <h3 id="villaCapacity">----</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="notes">
+            <h3>Stay notes</h3>
+            <ul id="villaNotes"></ul>
+          </div>
+        </div>
+
+        <form class="booking-card card-surface">
+          <h2>Guest details</h2>
+          <input type="text" placeholder="Full name">
+          <input type="email" placeholder="Email address">
+          <label for="selectedVilla">Selected villa</label>
+          <input type="text" id="selectedVilla" readonly>
+          <label>Check-in</label>
+          <input type="date">
+          <label>Check-out</label>
+          <input type="date">
+          <label>Guests</label>
+          <input type="number" min="1" value="1">
+          <button type="submit" class="btn btn-primary full">Confirm Booking</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container">
+        <div class="faq-list">
+          <details class="card-surface">
+            <summary>Can I choose my villa before completing the form?</summary>
+            <p>Yes. The booking page lets guests review and select a villa before finalizing reservation details.</p>
+          </details>
+          <details class="card-surface">
+            <summary>Do you accept last-minute reservations?</summary>
+            <p>Availability may allow same-day reservations, but advance booking is always recommended.</p>
+          </details>
+          <details class="card-surface">
+            <summary>Can I ask questions before confirming my reservation?</summary>
+            <p>Yes. You can use the Contact page or the AI assistant for booking concerns and villa recommendations.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/639123456789?text=Hello%20Serenity%20Pool!%20I%20want%20to%20ask%20about%20villa%20availability." class="whatsapp-float" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+
+  <div class="ai-chat-widget">
+    <button class="ai-chat-toggle" data-chat-toggle>AI Help</button>
+    <div class="ai-chat-box" data-chat-box>
+      <div class="ai-chat-header">
+        <div>
+          <strong>Serenity AI Concierge</strong>
+          <span>Online 24/7</span>
+        </div>
+        <button class="ai-chat-close" data-chat-close>×</button>
+      </div>
+      <div class="ai-chat-body" data-chat-body>
+        <div class="ai-message bot">I can help with booking steps, room rates, policies, and guest capacity.</div>
+      </div>
+      <div class="ai-chat-suggestions">
+        <button class="suggestion-btn" type="button">Room rates</button>
+        <button class="suggestion-btn" type="button">How to book</button>
+        <button class="suggestion-btn" type="button">Guest capacity</button>
+      </div>
+      <form class="ai-chat-input-wrap" data-chat-form>
+        <input type="text" data-chat-input placeholder="Ask about your reservation..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/ai-chat.js"></script>
+  <script>
+    const villaData = {
+      "Standard Room": {
+        price: 2800,
+        capacity: "2 - 10 pax",
+        notes: [
+          "Early check-in or extension time may be available for an added hourly fee.",
+          "Refundable security deposit applies upon arrival.",
+          "Breakfast and pool access are included in the stay."
+        ]
+      },
+      "Couple Room": {
+        price: 3200,
+        capacity: "2 - 4 pax",
+        notes: [
+          "Ideal for couples and intimate escapes.",
+          "Breakfast for two is included.",
+          "Romantic room setup can be requested."
+        ]
+      },
+      "Family Room": {
+        price: 3500,
+        capacity: "5 - 15 pax",
+        notes: [
+          "Best for families and group stays.",
+          "Extra mattress options may be available.",
+          "Pool access and breakfast are included."
+        ]
+      }
+    };
+
+    const bookingWrapper = document.getElementById("bookingWrapper");
+    const title = document.getElementById("villaTitle");
+    const selectedVilla = document.getElementById("selectedVilla");
+    const priceEl = document.getElementById("villaPrice");
+    const capacityEl = document.getElementById("villaCapacity");
+    const notesList = document.getElementById("villaNotes");
+
+    function selectVilla(villa) {
+      const data = villaData[villa];
+      if (!data) return;
+
+      title.innerText = villa;
+      selectedVilla.value = villa;
+      priceEl.innerText = data.price;
+      capacityEl.innerText = data.capacity;
+      notesList.innerHTML = "";
+
+      data.notes.forEach(note => {
+        const li = document.createElement("li");
+        li.textContent = note;
+        notesList.appendChild(li);
+      });
+
+      bookingWrapper.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.querySelectorAll(".select-room").forEach(button => {
+      button.addEventListener("click", () => selectVilla(button.dataset.villa));
+    });
+  </script>
+</body>
+</html>

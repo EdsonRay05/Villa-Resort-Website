@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Pool | Luxury Villa Resort</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">Serenity Pool</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="rooms.html">Villas</a>
+        <a href="contact.html">Contact</a>
+        <a href="book.html" class="nav-btn">Reserve Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Private Villa Resort Experience</p>
+          <h1>Where quiet luxury meets your perfect escape.</h1>
+          <p class="hero-text">
+            Discover elegant private villas, peaceful poolside spaces, and a stay experience
+            designed for rest, celebrations, and unforgettable moments.
+          </p>
+
+          <div class="hero-actions">
+            <a href="book.html" class="btn btn-primary">Book Your Stay</a>
+            <a href="rooms.html" class="btn btn-secondary">Explore Villas</a>
+          </div>
+
+          <div class="hero-stats">
+            <div><strong>3</strong><span>Signature Villas</span></div>
+            <div><strong>24/7</strong><span>Guest Support</span></div>
+            <div><strong>4.9/5</strong><span>Guest Satisfaction</span></div>
+          </div>
+        </div>
+
+        <aside class="booking-preview-card">
+          <p class="card-label">Quick Reserve</p>
+          <h2>Plan your villa stay in minutes</h2>
+          <p>
+            Choose your villa, review stay details, and book with a cleaner,
+            more elegant reservation flow.
+          </p>
+          <ul>
+            <li>Private pool access</li>
+            <li>Curated villa options</li>
+            <li>Fast and simple booking process</li>
+          </ul>
+          <a href="book.html" class="btn btn-primary full">Start Booking</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section availability-section">
+      <div class="container">
+        <div class="availability-box">
+          <div class="availability-copy">
+            <p class="eyebrow dark">Check availability</p>
+            <h2>Find your ideal villa stay in seconds.</h2>
+            <p>
+              Enter your dates and guest count to explore available villas
+              before completing your reservation.
+            </p>
+          </div>
+
+          <form class="availability-form" id="availabilityForm">
+            <div class="input-group">
+              <label for="checkin">Check-in</label>
+              <input type="date" id="checkin" name="checkin">
+            </div>
+
+            <div class="input-group">
+              <label for="checkout">Check-out</label>
+              <input type="date" id="checkout" name="checkout">
+            </div>
+
+            <div class="input-group">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>1 - 2 Guests</option>
+                <option>3 - 5 Guests</option>
+                <option>6 - 10 Guests</option>
+                <option>10+ Guests</option>
+              </select>
+            </div>
+
+            <div class="input-group button-wrap">
+              <label>&nbsp;</label>
+              <button type="submit" class="btn btn-primary full">Check Villas</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>Secure Reservation</strong>
+          <span>Protected inquiry and booking flow</span>
+        </div>
+        <div class="trust-item">
+          <strong>Verified Guest Reviews</strong>
+          <span>Built on real guest stay experiences</span>
+        </div>
+        <div class="trust-item">
+          <strong>Fast Response Support</strong>
+          <span>Quick help for booking and stay concerns</span>
+        </div>
+        <div class="trust-item">
+          <strong>Clear Stay Policies</strong>
+          <span>Know your booking details before payment</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow dark">About Serenity Pool</p>
+          <h2>A destination built for rest, celebrations, and unforgettable stays.</h2>
+        </div>
+        <p class="section-copy">
+          Serenity Pool is made for guests who want more than a basic overnight stay.
+          Each villa combines privacy, comfort, and elevated resort atmosphere so every
+          booking feels intimate, premium, and memorable.
+        </p>
+      </div>
+    </section>
+
+    <section class="section perks-section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow dark">Why book direct?</p>
+            <h2>Better value when you reserve through our website.</h2>
+          </div>
+        </div>
+
+        <div class="perks-grid">
+          <article class="perk-card">
+            <h3>Best rate support</h3>
+            <p>Book directly with us for rates and stay options handled more personally.</p>
+          </article>
+          <article class="perk-card">
+            <h3>Priority guest assistance</h3>
+            <p>Get faster help for room questions, special requests, and booking concerns.</p>
+          </article>
+          <article class="perk-card">
+            <h3>Flexible arrangements</h3>
+            <p>Direct guests can ask more easily about schedule adjustments and stay preferences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Why guests choose us</p>
+            <h2>Designed to feel luxurious, calm, and easy to love.</h2>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Private pool villas</h3>
+            <p>Enjoy peaceful spaces ideal for intimate vacations, barkada trips, family outings, and special occasions.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Elegant interiors</h3>
+            <p>Warm textures, polished finishes, and resort-inspired styling create a premium and relaxing atmosphere.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Smooth reservation flow</h3>
+            <p>Explore villas, review details, and move into booking without unnecessary friction or clutter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section amenities-section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow dark">Amenities</p>
+            <h2>Everything guests look for in a memorable villa stay.</h2>
+          </div>
+        </div>
+
+        <div class="amenities-grid">
+          <article class="amenity-card"><h3>Private pools</h3><p>Dedicated pool access for a more intimate and premium resort feel.</p></article>
+          <article class="amenity-card"><h3>Wi-Fi & entertainment</h3><p>Modern essentials to keep guests connected and comfortable throughout their stay.</p></article>
+          <article class="amenity-card"><h3>Parking access</h3><p>Convenient arrival and secure parking support for both individual and group stays.</p></article>
+          <article class="amenity-card"><h3>Event-ready spaces</h3><p>Flexible layouts for birthdays, reunions, intimate parties, and private gatherings.</p></article>
+          <article class="amenity-card"><h3>24/7 guest support</h3><p>Quick help for stay concerns, reservation questions, and guest assistance anytime.</p></article>
+          <article class="amenity-card"><h3>Relaxed luxury ambiance</h3><p>Warm design, curated layouts, and an atmosphere guests want to return to.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section villas-preview">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow dark">Featured villas</p>
+            <h2>Choose a stay that matches your mood.</h2>
+          </div>
+          <a href="rooms.html" class="text-link">View all villas</a>
+        </div>
+
+        <div class="villa-grid">
+          <article class="villa-card large-card">
+            <img src="https://baliluxuryprivatevillas.com/villas-photo/gallery/22_113220919633%2bPool-main-building-view_4231.jpg" alt="Standard villa with pool" />
+            <div class="villa-card-body">
+              <p class="villa-tag">Standard Villa</p>
+              <h3>Relaxed comfort with a private pool setting</h3>
+              <p>Perfect for calm escapes with balanced space, comfort, and easy access to resort amenities.</p>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/818685901.jpg?k=de45bbf4736e53a6884633eafb0bfcb2947de32b970cf5aeed9a4d3f1f3ac9ca&o=" alt="Luxury villa exterior" />
+            <div class="villa-card-body">
+              <p class="villa-tag">Luxury Villa</p>
+              <h3>Elevated ambiance for premium escapes</h3>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <img src="https://toanhuyhoang.com/wp-content/uploads/2021/08/ocean-villas-resort-1024x684.jpg" alt="Event villa resort view" />
+            <div class="villa-card-body">
+              <p class="villa-tag">Event Villa</p>
+              <h3>Spacious venue feel for larger occasions</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow dark">Guest reviews</p>
+            <h2>What guests love about the Serenity Pool experience.</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-score">4.9 / 5</p>
+            <p>“The place felt premium the moment we arrived. The pool area was clean, the villa looked elegant, and booking felt very smooth.”</p>
+            <strong>– Andrea M.</strong>
+          </article>
+          <article class="review-card">
+            <p class="review-score">4.8 / 5</p>
+            <p>“Perfect for family bonding. The villa was spacious, the atmosphere was relaxing, and the overall design made it feel worth the stay.”</p>
+            <strong>– Carlo R.</strong>
+          </article>
+          <article class="review-card">
+            <p class="review-score">5.0 / 5</p>
+            <p>“We booked for a celebration and loved how easy it was to choose a villa, check the details, and contact the resort.”</p>
+            <strong>– Denise T.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location-section">
+      <div class="container location-grid">
+        <div class="location-copy">
+          <p class="eyebrow dark">Location</p>
+          <h2>Easy to find, even easier to enjoy.</h2>
+          <p>
+            Show guests exactly where your resort is, what is nearby, and why the location
+            adds more value to the stay. You can replace the map below with your actual resort map embed.
+          </p>
+          <ul class="location-points">
+            <li>Accessible for private vehicles and group trips</li>
+            <li>Ideal for weekend escapes and planned celebrations</li>
+            <li>Gives guests more booking confidence before arrival</li>
+          </ul>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            src="https://www.google.com/maps?q=Quezon%20City&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Serenity Pool location map">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section nearby-section">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow dark">Nearby places</p>
+            <h2>Add more value by showing what is around the resort.</h2>
+          </div>
+        </div>
+
+        <div class="nearby-grid">
+          <article class="nearby-card">
+            <h3>Dining spots</h3>
+            <p>Highlight nearby restaurants and cafés so guests can picture a fuller, more enjoyable stay experience.</p>
+          </article>
+          <article class="nearby-card">
+            <h3>Tourist destinations</h3>
+            <p>Show attractions, nature spots, and leisure areas that make the location more appealing to travelers.</p>
+          </article>
+          <article class="nearby-card">
+            <h3>Essentials nearby</h3>
+            <p>Convenience stores, pharmacies, and transport access help guests feel more prepared and secure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section">
+      <div class="container experience-grid">
+        <div class="experience-image">
+          <img src="https://img.freepik.com/premium-photo/luxury-interior-exterior-design-pool-villa-with-livingroom_41487-70.jpg?w=2000" alt="Luxury pool villa interior and exterior" />
+        </div>
+
+        <div class="experience-content">
+          <p class="eyebrow dark">The serenity experience</p>
+          <h2>More than a stay, it is a complete villa atmosphere.</h2>
+          <p>From peaceful mornings by the pool to evening gatherings in beautifully prepared spaces, every detail is shaped to feel warm, inviting, and memorable.</p>
+          <a href="contact.html" class="btn btn-secondary dark-outline">Ask About Your Stay</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a
+    href="https://wa.me/639123456789?text=Hello%20Serenity%20Pool!%20I%20want%20to%20ask%20about%20villa%20availability."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Serenity Pool on WhatsApp">
+    WhatsApp Us
+  </a>
+
+  <div class="ai-chat-widget" id="aiChatWidget">
+    <button class="ai-chat-toggle" id="aiChatToggle" aria-label="Open AI customer service chat">
+      AI Help
+    </button>
+
+    <div class="ai-chat-box" id="aiChatBox">
+      <div class="ai-chat-header">
+        <div>
+          <strong>Serenity AI Concierge</strong>
+          <span>Online 24/7</span>
+        </div>
+        <button class="ai-chat-close" id="aiChatClose" aria-label="Close chat">×</button>
+      </div>
+
+      <div class="ai-chat-body" id="aiChatBody">
+        <div class="ai-message bot">
+          Hello! I’m your AI customer service assistant. I can help with villa rates,
+          availability, amenities, check-in time, and booking questions.
+        </div>
+      </div>
+
+      <div class="ai-chat-suggestions">
+        <button class="suggestion-btn" type="button">Room rates</button>
+        <button class="suggestion-btn" type="button">Check-in time</button>
+        <button class="suggestion-btn" type="button">Amenities</button>
+        <button class="suggestion-btn" type="button">How to book</button>
+      </div>
+
+      <form class="ai-chat-input-wrap" id="aiChatForm">
+        <input
+          type="text"
+          id="aiChatInput"
+          placeholder="Ask about rooms, booking, or amenities..."
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const availabilityForm = document.getElementById("availabilityForm");
+
+    availabilityForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const checkin = document.getElementById("checkin").value;
+      const checkout = document.getElementById("checkout").value;
+      const guests = document.getElementById("guests").value;
+
+      const params = new URLSearchParams({
+        checkin,
+        checkout,
+        guests
+      });
+
+      window.location.href = `book.html?${params.toString()}`;
+    });
+
+    const aiChatToggle = document.getElementById("aiChatToggle");
+    const aiChatBox = document.getElementById("aiChatBox");
+    const aiChatClose = document.getElementById("aiChatClose");
+    const aiChatForm = document.getElementById("aiChatForm");
+    const aiChatInput = document.getElementById("aiChatInput");
+    const aiChatBody = document.getElementById("aiChatBody");
+    const suggestionButtons = document.querySelectorAll(".suggestion-btn");
+
+    const aiReplies = {
+      "room rates": "Our sample rates start at ₱2,800 for Standard Room, ₱3,200 for Couple Room, and ₱3,500 for Family Room.",
+      "check-in time": "Standard check-in and check-out times apply, and early check-in may be requested depending on availability.",
+      "amenities": "We offer private pool access, Wi-Fi, parking, event-friendly spaces, and guest support.",
+      "how to book": "You can book by choosing your preferred villa, selecting your dates, and completing the reservation form on the booking page.",
+      "location": "The site currently shows a map embed placeholder, which you can replace with your exact resort location.",
+      "default": "Thanks for your message. For now, I can help with room rates, booking steps, amenities, and stay details."
+    };
+
+    function addMessage(message, type = "bot") {
+      const div = document.createElement("div");
+      div.className = `ai-message ${type}`;
+      div.textContent = message;
+      aiChatBody.appendChild(div);
+      aiChatBody.scrollTop = aiChatBody.scrollHeight;
+    }
+
+    function getReply(text) {
+      const lower = text.toLowerCase();
+
+      if (lower.includes("rate") || lower.includes("price")) return aiReplies["room rates"];
+      if (lower.includes("check-in") || lower.includes("checkout") || lower.includes("check out")) return aiReplies["check-in time"];
+      if (lower.includes("amenities") || lower.includes("pool") || lower.includes("wifi")) return aiReplies["amenities"];
+      if (lower.includes("book") || lower.includes("reservation")) return aiReplies["how to book"];
+      if (lower.includes("location") || lower.includes("map") || lower.includes("where")) return aiReplies["location"];
+
+      return aiReplies["default"];
+    }
+
+    aiChatToggle.addEventListener("click", () => {
+      aiChatBox.classList.toggle("active");
+    });
+
+    aiChatClose.addEventListener("click", () => {
+      aiChatBox.classList.remove("active");
+    });
+
+    aiChatForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = aiChatInput.value.trim();
+      if (!text) return;
+
+      addMessage(text, "user");
+      setTimeout(() => {
+        addMessage(getReply(text), "bot");
+      }, 500);
+
+      aiChatInput.value = "";
+    });
+
+    suggestionButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const text = button.textContent;
+        addMessage(text, "user");
+        setTimeout(() => {
+          addMessage(getReply(text), "bot");
+        }, 400);
+      });
+    });
+  </script>
+</body>
+</html>
